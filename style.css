@@ -1,20 +1,17 @@
-/* ===== RESET ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* ===== BASE ===== */
 body {
   font-family: 'Poppins', sans-serif;
   background: #0a0a0f;
   color: #ffffff;
   min-height: 100vh;
 }
-
-/* ===== GOOGLE FONT ===== */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
 /* ===== NAVBAR ===== */
 nav {
@@ -23,23 +20,11 @@ nav {
   justify-content: space-between;
   padding: 20px 40px;
   background: #0a0a0f;
-  /* backdrop-filter: blur(20px); */
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   position: sticky;
   top: 0;
   z-index: 100;
-  /* gap : 20px; */
 }
-
-/* nav h1 {
-  font-size: 26px;
-  font-weight: 700;
-  background: linear-gradient(135deg, #e50914, #ff6b6b);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  letter-spacing: 1px;
-} */
-
 
 nav h1 {
   font-size: 26px;
@@ -50,14 +35,12 @@ nav h1 {
   letter-spacing: 1px;
 }
 
-/* NAV RIGHT SIDE */
 #nav-right {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
-/* SEARCH WRAP */
 #nav-search-wrap {
   display: flex;
   align-items: center;
@@ -74,96 +57,14 @@ nav h1 {
   background: rgba(255, 255, 255, 0.07);
 }
 
-
-
-/* HEART BADA KIYA */
-#watchlist-btn {
-  background: rgba(229, 9, 20, 0.15);
-  border: 1px solid rgba(229, 9, 20, 0.4);
-  color: #ff6b6b;
-  padding: 10px 22px;
-  border-radius: 50px;
-  font-family: 'Poppins', sans-serif;
-  font-size: 22px;
-  /* font-weight: 600; */
-  cursor: pointer;
-  transition: all 0.3s;
-  line-height: 1;
-}
-
-#watchlist-btn:hover {
-  background: rgba(229, 9, 20, 0.3);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.3);
-}
-
-/* ===== SEARCH SECTION ===== */
-
-#search-icon-btn {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  color: #ffffff;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  font-size: 16px;
-  cursor: pointer;
-  transition: all 0.3s;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-#search-icon-btn:hover {
-  background: rgba(229, 9, 20, 0.2);
-  border-color: rgba(229, 9, 20, 0.5);
-}
-
-#search-dropdown {
-  display: none;
-  position: absolute;
-  top: 52px;
-  right: 0;
-  background: #12121a;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 14px;
-  padding: 10px;
-  gap: 8px;
-  flex-direction: row;
-  width: 320px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
-  z-index: 200;
-}
-
-#search-dropdown.open {
-  display: flex;
-}
-
-
-#search-section {
-  display: none;
-}
-/* #search-section {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 40px 20px 20px;
-} */
-
 #search {
   background: transparent;
   border: none;
-  color: #ffffff; 
+  color: #ffffff;
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
   outline: none;
   width: 220px;
-}
-
-#search:focus {
-  border-color: rgba(229, 9, 20, 0.6);
-  /* background: rgba(255, 255, 255, 0.09); */
 }
 
 #search::placeholder {
@@ -175,71 +76,36 @@ nav h1 {
   background: linear-gradient(135deg, #e50914, #ff4444);
   border: none;
   border-radius: 50px;
-  color: #ffffff; 
+  color: #ffffff;
   font-family: 'Poppins', sans-serif;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s;
-  /* white-space: nowrap; */
-  /* box-shadow: 0 4px 20px rgba(229, 9, 20, 0.3); */
 }
 
 #search-btn:hover {
-  /* transform: translateY(-2px); */
   transform: scale(1.03);
   box-shadow: 0 4px 16px rgba(229, 9, 20, 0.5);
 }
 
-/* ===== GENRE SECTION ===== */
-#genre-section {
-  /* display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 20px 40px 20px;
-  flex-wrap: nowrap;
-  overflow-x: auto;          /* scroll karo agar zyada hain */
-  /* scrollbar-width: none;     /* scrollbar hide */
-  /* border-bottom: 1px solid rgba(255, 255, 255, 0.05); */
-  /* background: rgba(255, 255, 255, 0.01); */ 
-
-  display : none;
-
-}
-
-.genre-btn {
-  padding: 9px 20px;
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 50px;
-  color: rgba(255, 255, 255, 0.7);
-  font-family: 'Poppins', sans-serif;
-  font-size: 13px;
-  cursor: pointer;
-  transition: all 0.25s;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-#genre-section::-webkit-scrollbar {
-  display: none;
-}
-
-
-.genre-btn:hover {
+#watchlist-btn {
   background: rgba(229, 9, 20, 0.15);
-  border-color: rgba(229, 9, 20, 0.4);
+  border: 1px solid rgba(229, 9, 20, 0.4);
   color: #ff6b6b;
-  transform: translateY(-2px);
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.3s;
+  line-height: 1;
 }
 
-.genre-btn.active {
-  background: rgba(229, 9, 20, 0.25);
-  border-color: #e50914;
-  color: #ff6b6b;
-  font-weight: 600;
-  box-shadow: 0 4px 16px rgba(229, 9, 20, 0.4);
+#watchlist-btn:hover {
+  background: rgba(229, 9, 20, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.3);
 }
 
 /* ===== MOVIES GRID ===== */
@@ -269,7 +135,13 @@ nav h1 {
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
 }
 
-/* OVERLAY — CLICK PE POORA UPAR AATA HAI */
+.movie-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
 .card-overlay {
   position: absolute;
   bottom: -100%;
@@ -290,12 +162,10 @@ nav h1 {
   z-index: 5;
 }
 
-/* Hover pe thoda peek */
 .movie-card:hover .card-overlay {
   bottom: -72%;
 }
 
-/* Click pe poora aao */
 .movie-card.active .card-overlay {
   bottom: 0;
 }
@@ -337,13 +207,6 @@ nav h1 {
 .card-overlay button:hover {
   transform: scale(1.05);
   box-shadow: 0 6px 20px rgba(229, 9, 20, 0.5);
-}
-
-.movie-card img {
-  width: 100%;
-  height: 380px;
-  object-fit: cover;
-  display: block;
 }
 
 .card-info {
@@ -394,11 +257,6 @@ nav h1 {
   padding: 60px;
   color: rgba(255, 255, 255, 0.4);
   font-size: 18px;
-}
-
-/* AI SECTION HIDE */
-#ai-section {
-  display: none;
 }
 
 /* ===== WATCHLIST MODAL ===== */
@@ -457,7 +315,6 @@ nav h1 {
 @media (max-width: 768px) {
   nav { padding: 16px 20px; }
   #search { width: 100%; }
-  #search-section { flex-direction: column; padding: 20px; }
   #movies-container {
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     padding: 20px;
