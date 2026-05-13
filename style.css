@@ -248,7 +248,6 @@ nav h1 {
   background: rgba(229, 9, 20, 0.3);
 }
 
-
 .loading {
   grid-column: 1 / -1;
   text-align: center;
@@ -256,7 +255,6 @@ nav h1 {
   color: rgba(255, 255, 255, 0.4);
   font-size: 18px;
 }
-
 
 #watchlist-modal {
   position: fixed;
